@@ -8,10 +8,10 @@ export default function Software() {
   const [activeTool, setActiveTool] = useState<number | null>(null);
 
   const software = [
-    { name: "Premiere Pro", desc: "Timeline Mastery", image: "/api/media/media__1785408424771.png", color: "#00005c", glow: "#9999ff" }, 
-    { name: "DaVinci Resolve", desc: "Color Science", image: "/api/media/media__1785408457636.png", color: "#1c1c1e", glow: "#ff5555" },
-    { name: "After Effects", desc: "Motion Design", image: "/api/media/media__1785408485172.png", color: "#00005c", glow: "#9999ff" },
-    { name: "Photoshop", desc: "Raster Editing", image: "/api/media/media__1785408498910.png", color: "#001d34", glow: "#31a8ff" }
+    { name: "Premiere Pro", desc: "Timeline Mastery", image: "https://res.cloudinary.com/dopitrpue/image/upload/v1785444367/premier_pro_y06tgh.webp", color: "#00005c", glow: "#9999ff" }, 
+    { name: "DaVinci Resolve", desc: "Color Science", image: "https://res.cloudinary.com/dopitrpue/image/upload/v1785444362/DaVinci_Resolve_Studio_os9uhx.png", color: "#1c1c1e", glow: "#ff5555" },
+    { name: "After Effects", desc: "Motion Design", image: "https://res.cloudinary.com/dopitrpue/image/upload/v1785444364/after_effects_yetkkf.webp", color: "#00005c", glow: "#9999ff" },
+    { name: "Photoshop", desc: "Raster Editing", image: "https://res.cloudinary.com/dopitrpue/image/upload/v1785444360/Adobe_Photoshop_CC_icon.svg_toeekh.webp", color: "#001d34", glow: "#31a8ff" }
   ];
 
   const quickX = useRef<gsap.QuickToFunc | null>(null);
